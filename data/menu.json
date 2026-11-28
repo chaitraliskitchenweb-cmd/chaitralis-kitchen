@@ -72,40 +72,40 @@
       "dates": "Tuesday, 10 November",
       "dishes": [
         {
-          "name": "Akkha Masur",
-          "desc": "Whole brown lentils cooked in a flavorful Maharashtrian-style spiced gravy",
+          "name": "Dum Aloo",
+          "desc": "Tender potatoes simmered in a rich, mildly spiced Indian gravy",
           "tag": "gravy",
           "tag_label": "Gravy"
         },
         {
-          "name": "Baingan Bharta (Vangyacha Bharit)",
-          "desc": "Smoky roasted eggplant mashed and blended with onions, spices, and fresh herbs",
-          "tag": "dry",
-          "tag_label": "Dry Sabzi"
-        },
-        {
-          "name": "Batata Rassa",
-          "desc": "Traditional Maharashtrian potato curry cooked in a spicy and flavorful gravy",
+          "name": "Methi Malai Mutter",
+          "desc": "Green peas cooked with fresh fenugreek leaves in a creamy, mildly spiced sauce",
           "tag": "gravy",
           "tag_label": "Gravy"
         },
         {
-          "name": "Paneer Bhurji",
-          "desc": "Crumbled paneer sautéed with onions, tomatoes, and aromatic Indian spices",
-          "tag": "dry",
-          "tag_label": "Dry Sabzi"
-        },
-        {
-          "name": "Rajma",
-          "desc": "Red kidney beans slow-cooked in a rich, homestyle North Indian gravy",
-          "tag": "gravy",
-          "tag_label": "Gravy"
-        },
-        {
-          "name": "Palak Dal",
-          "desc": "Nutritious lentils cooked with fresh spinach and traditional Indian spices",
+          "name": "Panchmel Dal",
+          "desc": "A wholesome blend of five lentils, slow-cooked with aromatic spices",
           "tag": "dal",
           "tag_label": "Dal"
+        },
+        {
+          "name": "Chavli Usal (Black-Eyed Peas)",
+          "desc": "Black-eyed peas cooked in a flavorful onion-tomato gravy with traditional Indian spices",
+          "tag": "gravy",
+          "tag_label": "Gravy"
+        },
+        {
+          "name": "Cabbage Chana Dal",
+          "desc": "Fresh cabbage cooked with split chickpeas and aromatic spices",
+          "tag": "dry",
+          "tag_label": "Dry Sabzi"
+        },
+        {
+          "name": "Dudhi (Lauki)",
+          "desc": "Tender bottle gourd cooked with a flavorful blend of traditional Indian spices",
+          "tag": "dry",
+          "tag_label": "Dry Sabzi"
         }
       ]
     },
