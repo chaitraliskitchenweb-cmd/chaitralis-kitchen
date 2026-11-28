@@ -751,14 +751,9 @@
     ],
     "specials": [
       {
-        "name": "Thalipith (2)",
+        "name": "Malvani Chana with Kombdi Vade",
         "desc": "Two traditional Maharashtrian multigrain savory flatbreads, served with a delicious accompaniment",
-        "price": "$9.99"
-      },
-      {
-        "name": "Pav Bhaji",
-        "desc": "Mumbai-style mixed vegetable mash cooked with buttery spices, served with soft pav",
-        "price": "$9.99"
+        "price": "$19.99"
       }
     ],
     "zones": [
