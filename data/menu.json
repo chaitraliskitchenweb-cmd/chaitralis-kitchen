@@ -72,40 +72,40 @@
       "dates": "Tuesday, 10 November",
       "dishes": [
         {
-          "name": "Dum Aloo",
-          "desc": "Tender potatoes simmered in a rich, mildly spiced Indian gravy",
+          "name": "Alu Che Fafade (Patra Curry)",
+          "desc": "Colocasia leaves cooked in a flavourful, mildly spiced traditional curry",
           "tag": "gravy",
           "tag_label": "Gravy"
         },
         {
-          "name": "Methi Malai Mutter",
-          "desc": "Green peas cooked with fresh fenugreek leaves in a creamy, mildly spiced sauce",
+          "name": "Saoji Masala Vangi",
+          "desc": "Eggplant cooked in a bold, spicy Saoji masala gravy",
+          "tag": "spicy",
+          "tag_label": "Spicy Gravy"
+        },
+        {
+          "name": "Moong Usal",
+          "desc": "Green gram cooked with traditional Maharashtrian spices and herbs",
           "tag": "gravy",
           "tag_label": "Gravy"
         },
         {
-          "name": "Panchmel Dal",
-          "desc": "A wholesome blend of five lentils, slow-cooked with aromatic spices",
-          "tag": "dal",
-          "tag_label": "Dal"
+          "name": "Maharashtrian Amti",
+          "desc": "A tangy and mildly sweet lentil curry seasoned with traditional Maharashtrian spices",
+          "tag": "spicy",
+          "tag_label": "Spicy Gravy"
         },
         {
-          "name": "Chavli Usal (Black-Eyed Peas)",
-          "desc": "Black-eyed peas cooked in a flavorful onion-tomato gravy with traditional Indian spices",
+          "name": "Mutter Paneer",
+          "desc": "Soft paneer and green peas cooked in a rich, mildly spiced tomato gravy",
           "tag": "gravy",
           "tag_label": "Gravy"
         },
         {
-          "name": "Cabbage Chana Dal",
-          "desc": "Fresh cabbage cooked with split chickpeas and aromatic spices",
-          "tag": "dry",
-          "tag_label": "Dry Sabzi"
-        },
-        {
-          "name": "Dudhi (Lauki)",
-          "desc": "Tender bottle gourd cooked with a flavorful blend of traditional Indian spices",
-          "tag": "dry",
-          "tag_label": "Dry Sabzi"
+          "name": "Chole",
+          "desc": "Chickpeas simmered in a flavourful North Indian onion-tomato masala",
+          "tag": "gravy",
+          "tag_label": "Gravy"
         }
       ]
     },
