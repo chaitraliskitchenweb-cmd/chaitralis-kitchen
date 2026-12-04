@@ -79,9 +79,9 @@
         },
         {
           "name": "Saoji Masala Vangi",
-          "desc": "Eggplant cooked in a bold, spicy Saoji masala gravy",
-          "tag": "spicy",
-          "tag_label": "Spicy Gravy"
+          "desc": "Eggplant cooked in a bold, Saoji masala gravy",
+          "tag": "gravy",
+          "tag_label": "Gravy"
         },
         {
           "name": "Moong Usal",
@@ -92,8 +92,8 @@
         {
           "name": "Maharashtrian Amti",
           "desc": "A tangy and mildly sweet lentil curry seasoned with traditional Maharashtrian spices",
-          "tag": "spicy",
-          "tag_label": "Spicy Gravy"
+          "tag": "gravy",
+          "tag_label": "Gravy"
         },
         {
           "name": "Mutter Paneer",
