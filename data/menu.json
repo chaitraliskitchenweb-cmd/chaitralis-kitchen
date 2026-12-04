@@ -751,9 +751,14 @@
     ],
     "specials": [
       {
-        "name": "Malvani Chana with Kombdi Vade",
-        "desc": "Two traditional Maharashtrian multigrain savory flatbreads, served with a delicious accompaniment",
-        "price": "$19.99"
+        "name": "Pithla Bhakri",
+        "desc": "Traditional Maharashtrian gram flour curry, seasoned with aromatic spices and served with freshly made bhakri",
+        "price": "$13.99"
+      },
+      {
+        "name": "Extra Bhakri",
+        "desc": "",
+        "price": "$3.50"
       }
     ],
     "zones": [
