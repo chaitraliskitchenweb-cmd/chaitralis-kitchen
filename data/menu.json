@@ -72,38 +72,38 @@
       "dates": "Tuesday, 8 December",
       "dishes": [
         {
-          "name": "Alu Che Fafade (Patra Curry)",
-          "desc": "Colocasia leaves cooked in a flavourful, mildly spiced traditional curry",
+          "name": "Tondli batata (Tindora)",
+          "desc": "",
+          "tag": "dry",
+          "tag_label": "Dry Sabzi"
+        },
+        {
+          "name": "Akkha Masur",
+          "desc": "",
           "tag": "gravy",
           "tag_label": "Gravy"
         },
         {
-          "name": "Saoji Masala Vangi",
-          "desc": "Eggplant cooked in a bold, Saoji masala gravy",
+          "name": "Veg Kolhapuri",
+          "desc": "",
           "tag": "gravy",
           "tag_label": "Gravy"
         },
         {
-          "name": "Moong Usal",
-          "desc": "Green gram cooked with traditional Maharashtrian spices and herbs",
+          "name": "Malvani Chana",
+          "desc": "",
           "tag": "gravy",
           "tag_label": "Gravy"
         },
         {
-          "name": "Maharashtrian Amti",
-          "desc": "A tangy and mildly sweet lentil curry seasoned with traditional Maharashtrian spices",
+          "name": "Paneer Bhurji",
+          "desc": "",
           "tag": "gravy",
           "tag_label": "Gravy"
         },
         {
-          "name": "Mutter Paneer",
-          "desc": "Soft paneer and green peas cooked in a rich, mildly spiced tomato gravy",
-          "tag": "gravy",
-          "tag_label": "Gravy"
-        },
-        {
-          "name": "Chole",
-          "desc": "Chickpeas simmered in a flavourful North Indian onion-tomato masala",
+          "name": "Dal Methi",
+          "desc": "",
           "tag": "gravy",
           "tag_label": "Gravy"
         }
