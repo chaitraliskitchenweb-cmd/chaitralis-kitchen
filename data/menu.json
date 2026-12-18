@@ -751,9 +751,14 @@
     ],
     "specials": [
       {
-        "name": "Batatavada (6) with garlic chutney",
-        "desc": "",
-        "price": "$15"
+        "name": "Dahi Vada",
+        "desc": "Soft lentil dumplings soaked in creamy yogurt, topped with sweet and tangy chutneys and spices",
+        "price": "$9.99"
+      },
+      {
+        "name": "Misal Pav",
+        "desc": "A Maharashtrian sprouted bean curry topped with crunchy farsan, served with soft pav",
+        "price": "$9.99"
       }
     ],
     "zones": [
