@@ -72,37 +72,37 @@
       "dates": "Tue, Dec 22, 2026",
       "dishes": [
         {
-          "name": "Tondli batata (Tindora)",
+          "name": "Veg Kadhai",
           "desc": "",
           "tag": "dry",
           "tag_label": "Dry Sabzi"
         },
         {
-          "name": "Akkha Masur",
+          "name": "Kadhi Pakoda",
           "desc": "",
           "tag": "gravy",
           "tag_label": "Gravy"
         },
         {
-          "name": "Veg Kolhapuri",
+          "name": "Dal Makhni",
           "desc": "",
           "tag": "gravy",
           "tag_label": "Gravy"
         },
         {
-          "name": "Malvani Chana",
+          "name": "Matki Usal",
           "desc": "",
           "tag": "gravy",
           "tag_label": "Gravy"
         },
         {
-          "name": "Paneer Bhurji",
+          "name": "Cobi Matar",
           "desc": "",
-          "tag": "gravy",
-          "tag_label": "Gravy"
+          "tag": "dry",
+          "tag_label": "Dry Sabzi"
         },
         {
-          "name": "Dal Methi",
+          "name": "Maharastrian Amti",
           "desc": "",
           "tag": "gravy",
           "tag_label": "Gravy"
